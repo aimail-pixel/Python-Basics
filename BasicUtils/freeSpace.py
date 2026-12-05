@@ -16,7 +16,7 @@ def main():
             "Format-Table -AutoSize",
         ]
     elif system in ("Linux", "Darwin"):
-        command = ["df", "-h"]
+        command = ["df", "-h"]   # df -h shows disk space in human-readable format
     else:
         raise OSError(f"Unsupported operating system: {system}")
 
