@@ -22,6 +22,7 @@ complete module program has its own script with a `main()` entry point.
 | `ExceptionHandling/` | Errors and exception handling |
 | `FileHandling/` | Files, CSV, and JSON |
 | `DailyUtilities/` | Practical utility programs |
+| `gRPC/` | gRPC client/server example |
 
 Lesson scripts use the topic name and an example number, for example
 `Branching/if_example_01.py`. Complete module programs are named

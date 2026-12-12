@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+package grpcdemo;
+
+import "google/protobuf/empty.proto";
+
+service DemoService {
+  rpc GetCurrentTime(google.protobuf.Empty) returns (TimeReply);
+  rpc ReverseString(ReverseRequest) returns (ReverseReply);
+}
+
+message TimeReply {
+  string current_time = 1;
+}
+
+message ReverseRequest {
+  string text = 1;
+}
+
+message ReverseReply {
+  string reversed_text = 1;
+}
